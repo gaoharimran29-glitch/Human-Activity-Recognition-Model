@@ -1,0 +1,14 @@
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.7.2
+scikit-multilearn==0.2.0
+xgboost==3.2.0
+lightgbm==4.6.0
+catboost==1.2.10
+matplotlib==3.10.8
+seaborn==0.13.2
+onnx==1.20.1
+onnxmltools==1.16.0
+onnxruntime==1.23.2
+skl2onnx==1.20.0
+joblib==1.5.3
